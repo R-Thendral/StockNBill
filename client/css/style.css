@@ -1,0 +1,46 @@
+body {
+  background: #f8f9fa;
+  min-height: 100vh;
+}
+.navbar-brand {
+  font-weight: 700;
+}
+.card-highlight {
+  border-left: 4px solid #0d6efd;
+}
+.table-wrap {
+  overflow-x: auto;
+}
+.toast-container {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  z-index: 1100;
+}
+.badge-expiry {
+  background-color: #ffc107;
+  color: #212529;
+}
+.badge-expired {
+  background-color: #dc3545;
+}
+.bill-table th, .bill-table td {
+  vertical-align: middle;
+}
+.print-area {
+  padding: 1rem;
+}
+@media print {
+  body *:not(.print-area):not(.print-area *) {
+    visibility: hidden;
+  }
+  .print-area, .print-area * {
+    visibility: visible;
+  }
+  .print-area {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+  }
+}
